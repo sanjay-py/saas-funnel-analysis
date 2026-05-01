@@ -1,0 +1,223 @@
+%-------------------------
+% Resume in Latex
+% Author : Sanjay Bidikar (Updated for Barclays DE Role)
+%------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% \usepackage{helvet}
+% \renewcommand{\familydefault}{\sfdefault}
+
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.6in}
+\addtolength{\textwidth}{1.2in}
+
+\addtolength{\topmargin}{-0.72in}
+\addtolength{\textheight}{1.87in}
+
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}
+  {\vspace{-4pt}\bfseries\large\raggedright}
+  {}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+
+
+
+% Ensure that generated PDF is machine-readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{1pt}
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-1pt}
+}
+
+
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \vspace{0pt}
+  \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-1pt}
+}
+
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=*, itemsep=0.5pt, topsep=0pt]
+}
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{0pt}
+}
+
+\newcommand{\namefont}{\fontsize{18pt}{20pt}\selectfont}
+
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+\setlength{\parskip}{0pt}
+
+
+%----------HEADING (LEFT-ALIGNED)----------
+\begin{flushleft}
+    \textbf{\namefont Sanjay Bidikar} \\ \vspace{2pt}
+    \small +91 96637 03242 $|$ 
+    \small Belagavi, KA $|$
+    \href{mailto:sanjaybidikar08@gmail.com}{\underline{ sanjaybidikar08@gmail.com}} $|$ 
+    \href{https://www.linkedin.com/in/sanjay-bidikar-213404203/}{\underline{linkedin.com/in/sanjaybidikar}} $|$
+    \href{https://github.com/sanjay-py}{\underline{github.com/sanjay-py}}
+
+\end{flushleft}     
+
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{
+Data Analyst with 2+ years of experience in SQL, Python, Power BI, and MS Excel, delivering end-to-end analytics solutions and dashboards for commercial and operational use cases. Skilled in ETL pipeline development, A/B testing, cohort analysis, and translating business questions into actionable insights using Amazon Redshift, DAX, and Power Query.
+}
+
+%-----------SKILLS-----------
+\section{Technical Skills}
+\resumeSubHeadingListStart
+  \small
+  \resumeItem{\textbf{Data Analytics \& BI:} Power BI (DAX, Power Query, Drill-through), MS Excel (Pivot Tables, INDEX-MATCH), SQL (CTEs, Window Functions), Amazon Redshift.}
+  
+  \resumeItem{\textbf{Programming:} Python (Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn), ETL Pipelines, Data Wrangling, Feature Engineering.}
+  
+  \resumeItem{\textbf{Analytics:} A/B Testing, Cohort Analysis, Funnel Analysis, EDA, Hypothesis Testing (Chi-Square, ANOVA), KPI Reporting, Data Storytelling.}
+  
+  \resumeItem{\textbf{Tools \& AI:} Git, Streamlit, LangChain, Ollama (Llama 3.2/Phi-3), Google Ads API, SQLAlchemy, JIRA.}
+\resumeSubHeadingListEnd
+
+
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+  {Data Analyst $|$ Express Analytics}{February 2024 -- Present}
+  {Pune, India}{}
+  \resumeItemListStart
+    \resumeItem{\textbf{Technologies Used:} SQL, Python, Power BI, MS Excel, Amazon Redshift, Git, JIRA}
+    \resumeItem{Partnered with marketing and business stakeholders across \textbf{5+ channels} to define KPIs, design reporting frameworks, and deliver data-driven insights that improved campaign performance tracking and spend allocation.}
+    \resumeItem{Developed and maintained \textbf{ETL pipelines} using SQL (CTEs, window functions) and Python (Pandas, NumPy) to extract, transform, and load large-scale multi-channel campaign datasets from Amazon Redshift, enabling trend analysis of ROI, customer engagement, and channel effectiveness.}
+    \resumeItem{Built \textbf{8+ interactive Power BI dashboards} with drill-through reports, dynamic DAX measures, and Power Query transformations to monitor subscriber growth, revenue, cost, and margin metrics --- used weekly by \textbf{15+ business stakeholders}.}
+    \resumeItem{Conducted \textbf{A/B testing}, cohort analysis, and statistical hypothesis testing (ANOVA, Chi-Square) to optimize audience targeting strategies, improving marketing spend efficiency and contributing to a \textbf{measurable reduction in cost-per-acquisition}.}
+    \resumeItem{Contributed to a \textbf{GenAI-powered Google Ads analytics platform} supporting SKU-level performance analysis and enabling natural language-based campaign insights for non-technical stakeholders.}
+\resumeItemListEnd
+
+
+
+\resumeSubheading
+  {Data Analyst Intern $|$ Express Analytics}{May 2023 -- January 2024}
+  {Remote}{}
+  \resumeItemListStart
+    \resumeItem{Automated \textbf{data quality validation}, deduplication, and anomaly detection across multiple datasets, reducing manual effort by \textbf{70\%} and improving analytical reliability and ETL pipeline throughput.}
+    \resumeItem{Designed optimized \textbf{SQL views and structured Excel models} (Pivot Tables, Power Query, INDEX-MATCH) to streamline analyst access to marketing datasets, cutting ad-hoc query turnaround time by \textbf{40\%}.}
+    \resumeItem{Extracted, transformed, and analyzed structured campaign data from \textbf{Amazon Redshift} to support monthly and quarterly reporting pipelines for business stakeholders.}
+\resumeItemListEnd
+
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+
+\resumeProjectHeading
+    {\textbf{Product Analytics \& A/B Testing --- SaaS Funnel Analysis}}
+    {\href{https://github.com/sanjay-py/saas-funnel-analysis}{\small (GitHub)}}
+\resumeItemListStart
+    \resumeItem{Built an \textbf{end-to-end analytics pipeline} on \textbf{2M+ e-commerce events (5GB)} to analyze a View $\rightarrow$ Cart $\rightarrow$ Purchase funnel using Python, SQL, and Power BI.}
+    \resumeItem{Identified a \textbf{98.6\% drop-off} between views (1.94M) and cart additions (26K), pinpointing the Product Detail Page as the primary conversion bottleneck with a targeted optimization recommendation.}
+    \resumeItem{Designed an \textbf{A/B test} (Chi-Square, $p = 0.40$); concluded no statistically significant improvement, preventing a premature rollout.}
+    \resumeItem{Authored \textbf{SQL CTEs} for funnel and Day-1/Day-7 cohort retention; delivered a \textbf{4-page Power BI dashboard} covering funnel, heatmap, and A/B comparison.}
+\resumeItemListEnd
+
+
+\resumeProjectHeading
+    {\textbf{GenAI-Powered Marketing Analytics Assistant}}
+    {\href{https://github.com/sanjay-py/GenAI-Powered-Marketing-Analytics-Assistant}{\small (GitHub)}}
+\resumeItemListStart
+    \resumeItem{Architected an \textbf{AI-powered analytics assistant} translating natural language queries into optimized SQL, reducing insight retrieval time for non-technical stakeholders by \textbf{80\%}.}
+    \resumeItem{Designed a \textbf{Star Schema} in Amazon Redshift (Fact + Dimension tables) supporting multi-channel campaign reporting across Google, Meta, and Email.}
+    \resumeItem{Automated \textbf{ROI, ROAS, CTR, CVR, and MoM/YoY} KPI computation, enabling real-time executive summaries via an integrated LLM insight generator.}
+    \resumeItem{Deployed a \textbf{Streamlit + Plotly} frontend enabling self-serve analytics for the marketing organization.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {KLS Gogte Institute of Technology}{Belagavi, Karnataka}
+      {Master of Computer Applications (MCA)}{Nov. 2021 -- Aug. 2023}
+  \resumeSubHeadingListEnd
+
+
+
+\end{document}
