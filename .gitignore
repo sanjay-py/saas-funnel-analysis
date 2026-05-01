@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+data/raw/
+data/processed/
+*.csv
+*.parquet
+*.xlsx
+
+# Dashboard (too large for GitHub)
+dashboard/*.pbix
+
+# Environment
+.env
+*.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+app_debug.log
+
+# Kaggle cache
+~/.cache/kagglehub/
